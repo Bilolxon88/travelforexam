@@ -1,0 +1,241 @@
+@import url("https://fonts.googleapis.com/css2?family=Flow+Circular&display=swap");
+/* Circular Std */
+@import url("https://fonts.googleapis.com/css2?family=Flow+Circular&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+/* roboto */
+@import url("https://fonts.googleapis.com/css2?family=Allison&display=swap");
+/* alisson */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+header {
+  width: 100%;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 100px;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.nav__links--link {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  color: #000;
+}
+
+.hero {
+  width: 100%;
+  height: 812px;
+  background-image: url(/images/image\ 12.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 187px;
+}
+
+.hero__left {
+  padding-left: 90px;
+  padding-top: 260px;
+}
+
+.hero__right {
+  padding-top: 100px;
+  padding-right: 90px;
+}
+
+.hero__left--toptitle {
+  font-family: Allison;
+  font-weight: 400;
+  font-size: 200px;
+  color: #ffc700;
+  line-height: 0.1px;
+}
+
+.hero__left--bottomtitle {
+  font-family: Circular Std;
+  font-weight: 900;
+  font-size: 300px;
+  color: #ffffff;
+  font-family: Roboto;
+}
+
+.hero__right--destination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hero__right--dest {
+  width: 170px;
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.destiantion__dests--paraty {
+  width: 310px;
+  height: 553px;
+  background-image: url(/images/Group\ 9.png);
+}
+.destiantion__dests--morettas {
+  width: 310px;
+  height: 553px;
+  background-image: url(/images/Group\ 8.png);
+}
+
+.destiantion__dests--olinda {
+  width: 310px;
+  height: 553px;
+  background-image: url(/images/Group\ 7.png);
+}
+
+.destiantion__dests--gramado {
+  width: 310px;
+  height: 553px;
+  background-image: url(/images/Group\ 6\ \(1\).png);
+}
+
+.destination__dests {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 90px 100px;
+}
+
+.destination {
+  width: 100%;
+  height: 1057px;
+  background: linear-gradient(#00beac, #00beac00);
+}
+
+.destination__top--title {
+  width: 579px;
+  font-family: Allison;
+  font-weight: 400;
+  font-size: 200px;
+  color: #ffd600;
+  line-height: 75px;
+  text-align: center;
+}
+
+.destination__top--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding-top: 80px;
+}
+
+.destiantion__top--span {
+  font-family: Roboto;
+  font-weight: 900;
+  font-size: 80px;
+  color: #ffffff;
+}
+
+.destination__top--subtitle {
+  width: 972px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 26px;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 46px;
+}
+
+.more {
+  width: 100%;
+  height: 1131px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.more__top--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding-top: 80px;
+}
+
+.more__top--title {
+  width: 579px;
+  font-family: Allison;
+  font-weight: 400;
+  font-size: 200px;
+  color: #0ca296;
+  line-height: 75px;
+  text-align: center;
+}
+
+.more__top--span {
+  font-family: Roboto;
+  font-weight: 900;
+  font-size: 80px;
+  color: #000000;
+}
+
+.more__top--subtitle {
+  width: 972px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 26px;
+  color: #565656;
+  text-align: center;
+  padding-top: 46px;
+  padding-bottom: 90px;
+}
+
+footer {
+  width: 100%;
+  height: 850px;
+  background-image: url(/images/Footer.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 400px;
+  padding-left: 77px;
+  padding-right: 232px;
+}
+
+.footer__links--title {
+  font-family: Roboto;
+  font-weight: 900;
+  font-size: 16px;
+  color: #d0d0d0;
+  padding-bottom: 20px;
+}
+
+.footer__links--link {
+  height: 10px;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 16px;
+  color: #FFFFFFCC;
+}
+
+.footer__links--icons{
+  color: #ffffff;
+}
